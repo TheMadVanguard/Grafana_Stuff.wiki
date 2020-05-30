@@ -1,1 +1,0 @@
-You will need to edit the telegraf conf file to include the outputs and inputs listed [here](https://github.com/TheMadVanguard/Grafana_Stuff/blob/master/Veeam/B%26R/telegraf.conf)
