@@ -4,12 +4,18 @@ I would recommend creating a folder within C:/Program Files/ and extracting the 
 
 From a console window, as an administrator, we need to launch the following:
 
-`"C:\Program Files\Telegraf\telegraf.exe" --service install`
+```powershell
+"C:\Program Files\Telegraf\telegraf.exe" --service install
+```
 
 And with this we would have telegraph installed, to start it, we can launch it using the config with the following command:
 
-`C:\"Program Files"\Telegraf\telegraf.exe --config C:\"Program Files"\Telegraf\telegraf.conf --test`
+```powershell
+"C:\Program Files\Telegraf\telegraf.exe" --config "C:\Program Files\Telegraf\telegraf.conf" --test
+```
 
 Once you have finished testing you can start the service with:
 
-`net start telegraf`
+```powershell
+net start telegraf
+```
