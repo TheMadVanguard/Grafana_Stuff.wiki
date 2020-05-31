@@ -1,4 +1,4 @@
-The script can be downloaded from [GitHub](https://github.com/TheMadVanguard/Grafana_Stuff/blob/master/Office_365/veeam_office365.sh) it needs a little bit tweaking prior to running it.  
+The script can be downloaded from [GitHub](https://github.com/TheMadVanguard/Grafana_Stuff/blob/master/Veeam/Office_365/veeam_office365.sh) it needs a little bit tweaking prior to running it.  
 
 The script gathers the following information:
 >* Number of Licensed Users
