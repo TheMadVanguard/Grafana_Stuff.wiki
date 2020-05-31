@@ -6,3 +6,4 @@
 * [Grafana Config](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Grafana-Setup)
 
 ### Veeam Backup for Office 365
+* [Getting stats from Veeam Backup for Microsoft Office 365](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Getting-stats-from-Veeam-Backup-for-Microsoft-Office-365)
