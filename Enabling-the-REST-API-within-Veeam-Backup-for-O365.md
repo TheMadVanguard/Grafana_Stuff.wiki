@@ -1,4 +1,4 @@
-Before we can generating some statics from Veeam we need to enable the REST API by going to "File > General options > REST API"
+Before we can generating some statics from Veeam we need to enable the REST API by going to "File > General options > REST API"  
 ![](https://www.jayp.io/wp-content/uploads/2020/05/Veeam_Settings.png)
 
 Once enabled, we need to install a certificate, you can either use your own or a self signed certificate. 
