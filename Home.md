@@ -6,3 +6,6 @@ Welcome to the Grafana_Stuff wiki!
 * [Installing telegraf on Windows](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Installing-telegraf-on-Windows)
 * [Configuring telegraf (Veeam B&R)](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Configuring-telegraf-for-Veeam-Backup-and-Replication)
 * [Grafana Config](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Grafana-Setup)
+
+### Veeam Backup for Office 365
+* [Getting stats from Veeam Backup for Microsoft Office 365](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Getting-stats-from-Veeam-Backup-for-Microsoft-Office-365)
