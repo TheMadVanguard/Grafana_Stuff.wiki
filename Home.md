@@ -11,3 +11,5 @@ Welcome to the Grafana_Stuff wiki!
 * [Enabling the REST API within Veeam Backup for O365](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Enabling-the-REST-API-within-Veeam-Backup-for-O365)
 * [Getting stats from Veeam Backup for Microsoft Office 365](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Getting-stats-from-Veeam-Backup-for-Microsoft-Office-365)
 * [Grafana Configuration for Veeam Backup for Microsoft Office 365](https://github.com/TheMadVanguard/Grafana_Stuff/wiki/Grafana-Configuration-for-Veeam-Backup-for-Microsoft-Office-365)
+
+### Collecting SmartThings data in InfluxDB
